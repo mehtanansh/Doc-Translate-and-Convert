@@ -1,0 +1,10 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+pdfplumber==0.10.4
+pytesseract==0.3.10
+pillow==10.1.0
+langdetect==1.0.9
+torch==2.1.1
+transformers==4.35.2
+requests==2.31.0
